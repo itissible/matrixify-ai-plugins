@@ -33,5 +33,5 @@ pages.
 
 ## License
 
-The files here are under the MIT license in the repository's `LICENSE`. It does not license the Matrixify name or
-logo.
+The files here are under the MIT license in the repository's `LICENSE`. It does not cover the Matrixify app, nor
+the Matrixify name and logo, including `assets/logo.png`.

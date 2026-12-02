@@ -13,5 +13,5 @@ Other AI tools connect to the same MCP server directly - see the
 
 ## License
 
-The files here are under the MIT license in `LICENSE`. It does not license the Matrixify app, nor the Matrixify name
-or logo.
+The files here are under the MIT license in `LICENSE`. It does not cover the Matrixify app, its source code or
+service, nor the Matrixify name and logo, including every `assets/logo.png`.

@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 ITissible SIA
 
-This license covers only the files of the Matrixify plugins in this
-repository: the plugin and marketplace manifests, mcp.json and the README.md
-files. It does not cover the Matrixify app, its source code or service, nor
-the Matrixify name and logo, including every assets/logo.png.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
