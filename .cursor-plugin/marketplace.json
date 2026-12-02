@@ -1,0 +1,16 @@
+{
+  "name": "matrixify",
+  "owner": {
+    "name": "ITissible SIA"
+  },
+  "metadata": {
+    "description": "Matrixify plugins for AI tools - manage Shopify store data with bulk imports, exports, updates and migrations."
+  },
+  "plugins": [
+    {
+      "name": "matrixify",
+      "source": "cursor",
+      "description": "Manage Shopify store data through Matrixify: bulk import, export, update, and migrate."
+    }
+  ]
+}
