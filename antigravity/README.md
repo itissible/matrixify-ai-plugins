@@ -35,5 +35,8 @@ pages.
 
 ## License
 
-The files here are under the MIT license in the repository's `LICENSE`. It does not cover the Matrixify app, nor
-the Matrixify name and logo, including `assets/logo.svg`.
+The files here are under the MIT license in `LICENSE`. It does not cover the Matrixify app, nor the Matrixify name
+and logo, including `assets/logo.svg`.
+
+ITissible SIA permits Google to copy and show `assets/logo.svg` and the Matrixify name to list and display this plugin
+in the Antigravity Marketplace.

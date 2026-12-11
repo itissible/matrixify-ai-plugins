@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "matrixify",
   "displayName": "Matrixify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage Shopify store data through Matrixify: bulk import, export, update, and migrate.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Export all Products of my Shopify store to a spreadsheet",
-    "Import the Products from this spreadsheet into my Shopify store",
+    "Export all Products of my Shopify store to a spreadsheet with Matrixify",
+    "Import the Products from this spreadsheet into my Shopify store with Matrixify",
     "Show my latest Matrixify jobs and whether any of them failed"
   ],
   "author": {
